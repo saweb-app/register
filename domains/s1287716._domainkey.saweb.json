@@ -1,0 +1,8 @@
+{
+    "owner": {
+        "username": "saweb-app"
+    },
+    "records": {
+        "CNAME": "dkim.smtp2go.net"
+    }
+}
